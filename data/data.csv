@@ -1,0 +1,165 @@
+Country,GDP,Region,Regime type,Democracy Index,GDP Bias,Alternate GDP,Income group,Gini coefficient,World Inequality Database,Income decile WIDER,Income Decile PIP
+Singapore,132600.0,Asia and Austral­asia,Flawed democracy,6.18,Tax Haven,132600.0,High income,47.30,32.89,1.59,
+Luxembourg,128200.0,Western Europe,Full democracy,9.08,Tax Haven,128200.0,High income,32.91,31.48,2.19,2.787
+Ireland,115300.0,Western Europe,Full democracy,9.33,Tax Haven,115300.0,High income,30.29,40.86,1.77,3.633
+Norway,91100.0,Western Europe,Full democracy,9.81,Oil & Gas,91100.0,High income,29.48,25.17,1.94,3.365
+Switzerland,82000.0,Western Europe,Full democracy,9.32,Tax Haven,82000.0,High income,33.82,31.64,2.50,2.950
+Qatar,110900.0,Middle East and North Africa,Authoritarian,3.17,Oil & Gas,110900.0,High income,24.60,53.78,,2.556
+Taiwan,32300.0,Asia and Austral­asia,Full democracy,8.78,No Bias,32300.0,High income,32.58,34.92,2.53,3.515
+Guyana,70300.0,Latin America and the Carib­bean,Flawed democracy,6.09,No Bias,70300.0,High income,35.00,52.41,1.09,1.158
+United States,75500.0,North America,Flawed democracy,7.65,Oil & Gas,57467,High income,39.79,48.27,1.42,1.762
+Denmark,73700.0,Western Europe,Full democracy,9.42,Effective Society,49496,High income,28.47,40.57,1.99,3.695
+Netherlands,70900.0,Western Europe,Full democracy,8.93,Tax Haven,70900.0,High income,26.04,33.14,1.92,3.625
+Hong Kong,66200.0,Asia and Austral­asia,Hybrid regime,5.03,Tax Haven,66200.0,High income,42.00,48.18,0.70,
+United Arab Emirates,68600.0,Middle East and North Africa,Authoritarian,3.18,Oil & Gas,68600.0,High income,25.97,47.78,3.98,2.835
+Iceland,65600.0,Western Europe,Full democracy,9.38,Effective Society,51399,High income,26.27,29.51,4.03,4.033
+Malta,60500.0,Western Europe,Flawed democracy,7.93,No Bias,60500.0,High income,31.64,34.13,1.99,3.095
+Belgium,63100.0,Western Europe,Flawed democracy,7.77,No Bias,63100.0,High income,26.70,29.54,2.26,3.645
+Austria,63300.0,Western Europe,Full democracy,8.42,Effective Society,50078,High income,30.70,34.19,1.89,2.765
+Germany,62800.0,Western Europe,Full democracy,8.73,No Bias,62800.0,High income,30.64,34.04,1.82,2.940
+Sweden,63300.0,Western Europe,Full democracy,9.35,Effective Society,49175,High income,30.08,33.75,1.78,2.806
+Australia,60100.0,Asia and Austral­asia,Full democracy,8.85,Oil & Gas,60100.0,High income,34.33,32.91,2.68,2.765
+Saudi Arabia,62700.0,Middle East and North Africa,Authoritarian,2.08,Oil & Gas,62700.0,High income,42.20,54.41,,
+Canada,56700.0,North America,Full democracy,9.08,Oil & Gas,56700.0,High income,28.80,35.18,3.30,2.973
+Finland,55600.0,Western Europe,Full democracy,9.37,No Bias,55600.0,High income,28.71,31.64,2.18,3.840
+South Korea,50400.0,Asia and Austral­asia,Flawed democracy,7.75,No Bias,50400.0,High income,33.10,32.55,1.24,2.946
+France,54500.0,Western Europe,Full democracy,8.05,No Bias,54500.0,High income,31.63,34.79,2.16,2.933
+United Kingdom,52500.0,Western Europe,Full democracy,8.34,No Bias,52500.0,High income,34.24,33.70,2.27,3.041
+Cyprus,53300.0,Western Europe,Flawed democracy,7.45,No Bias,53300.0,High income,31.25,33.45,2.46,3.547
+Italy,53100.0,Western Europe,Flawed democracy,7.58,No Bias,53100.0,High income,34.92,39.05,1.54,2.303
+Czech Republic,48000.0,Eastern Europe and Central Asia,Full democracy,8.15,No Bias,48000.0,High income,26.24,29.66,2.58,3.893
+Bahrain,59100.0,Middle East and North Africa,Authoritarian,2.45,No Bias,59100.0,High income,59.60,55.72,,
+Slovenia,48500.0,Eastern Europe and Central Asia,Flawed democracy,7.82,No Bias,48500.0,High income,24.28,30.65,1.97,4.196
+Lithuania,47200.0,Eastern Europe and Central Asia,Flawed democracy,7.55,No Bias,47200.0,High income,36.68,41.84,1.29,2.625
+Spain,48400.0,Western Europe,Full democracy,8.20,No Bias,48400.0,High income,33.99,33.13,1.73,2.211
+Israel,47300.0,Middle East and North Africa,Flawed democracy,7.8,No Bias,47300.0,High income,34.00,47.80,1.87,2.000
+Poland,45100.0,Eastern Europe and Central Asia,Flawed democracy,7.65,No Bias,45100.0,High income,28.56,34.59,2.09,3.354
+Japan,46100.0,Asia and Austral­asia,Full democracy,8.85,No Bias,46100.0,High income,33.40,44.24,1.85,2.993
+New Zealand,48200.0,Asia and Austral­asia,Full democracy,9.62,No Bias,48200.0,High income,32.00,34.63,2.90,
+Croatia,42600.0,Eastern Europe and Central Asia,Flawed democracy,6.5,No Bias,42600.0,High income,28.92,32.04,1.40,3.110
+Estonia,41507.0,Eastern Europe and Central Asia,Full democracy,8.07,No Bias,41507.0,High income,31.95,38.16,1.67,3.093
+Portugal,41900.0,Western Europe,Full democracy,8.28,No Bias,41900.0,High income,34.59,35.60,1.85,2.796
+Russia,41700.0,Eastern Europe and Central Asia,Authoritarian,2.03,Oil & Gas,41700.0,High income,36.03,50.77,3.08,2.686
+Hungary,40700.0,Eastern Europe and Central Asia,Flawed democracy,6.58,No Bias,40700.0,High income,29.32,33.50,1.83,3.518
+Slovakia,40300.0,Eastern Europe and Central Asia,Flawed democracy,6.94,No Bias,40300.0,High income,24.12,25.98,2.97,3.421
+Romania,40600.0,Eastern Europe and Central Asia,Flawed democracy,6.11,No Bias,40600.0,High income,34.10,35.77,1.17,1.901
+Kazakhstan,35900.0,Eastern Europe and Central Asia,Authoritarian,2.91,Oil & Gas,35900.0,Upper middle income,27.79,35.29,4.28,4.299
+Malaysia,34100.0,Asia and Austral­asia,Flawed democracy,7.11,No Bias,34100.0,Upper middle income,,47.48,2.26,2.346
+Greece,37800.0,Western Europe,Full democracy,8.07,No Bias,37800.0,High income,33.25,35.00,1.94,2.610
+Panama,36400.0,Latin America and the Carib­bean,Flawed democracy,7.04,No Bias,36400.0,High income,49.60,52.41,1.23,1.234
+Turkey,35300.0,Western Europe,Hybrid regime,4.26,No Bias,35300.0,Upper middle income,42.60,51.68,2.00,1.988
+Kuwait,45400.0,Middle East and North Africa,Authoritarian,2.78,Oil & Gas,45400.0,High income,36.02,52.90,2.80,
+Oman,36700.0,Middle East and North Africa,Authoritarian,3.05,Oil & Gas,36700.0,High income,30.09,54.88,,
+Latvia,38900.0,Eastern Europe and Central Asia,Flawed democracy,7.73,No Bias,38900.0,High income,34.56,34.61,1.37,2.607
+Bulgaria,34100.0,Eastern Europe and Central Asia,Flawed democracy,6.34,No Bias,34100.0,High income,39.01,44.18,1.58,2.007
+Uruguay,32000.0,Latin America and the Carib­bean,Full democracy,8.92,No Bias,32000.0,High income,,47.17,2.24,2.162
+Chile,30200.0,Latin America and the Carib­bean,Flawed democracy,7.97,No Bias,30200.0,High income,44.50,58.95,2.06,2.268
+Trinidad and Tobago,31700.0,Latin America and the Carib­bean,Flawed democracy,7.09,No Bias,31700.0,High income,40.27,52.41,2.07,2.127
+Montenegro,27900.0,Eastern Europe and Central Asia,Flawed democracy,6.73,No Bias,27900.0,Upper middle income,32.90,32.13,2.30,2.141
+Belarus,29000.0,Eastern Europe and Central Asia,Authoritarian,1.99,No Bias,29000.0,Upper middle income,24.38,29.92,4.45,4.454
+Mauritius,27300.0,Sub-Saharan Africa,Full democracy,8.23,No Bias,27300.0,Upper middle income,38.47,47.40,2.91,2.915
+Serbia,26900.0,Eastern Europe and Central Asia,Flawed democracy,6.30,No Bias,26900.0,Upper middle income,34.98,33.75,2.28,2.489
+Costa Rica,27000.0,Latin America and the Carib­bean,Full democracy,8.29,No Bias,27000.0,Upper middle income,47.15,57.50,1.66,1.639
+Argentina,26500.0,Latin America and the Carib­bean,Flawed democracy,6.89,No Bias,26500.0,Upper middle income,37.80,43.91,1.83,2.008
+Georgia,25000.0,Eastern Europe and Central Asia,Hybrid regime,4.36,No Bias,25000.0,Upper middle income,36.93,45.03,2.65,2.638
+Dominican Republic,24200.0,Latin America and the Carib­bean,Flawed democracy,6.75,No Bias,24200.0,Upper middle income,38.10,47.77,2.56,2.610
+North Macedonia,24500.0,Eastern Europe and Central Asia,Flawed democracy,6.28,No Bias,24500.0,Upper middle income,33.51,29.66,1.88,1.878
+China,23800.0,Asia and Austral­asia,Authoritarian,2.24,No Bias,23800.0,Upper middle income,36.67,43.35,2.92,3.039
+Albania,18900.0,Eastern Europe and Central Asia,Flawed democracy,6.2,No Bias,18900.0,Upper middle income,29.42,32.14,3.41,3.418
+Thailand,21700.0,Asia and Austral­asia,Flawed democracy,6.59,No Bias,21700.0,Upper middle income,35.12,51.75,3.17,3.186
+Armenia,20100.0,Eastern Europe and Central Asia,Hybrid regime,5.35,No Bias,20100.0,Upper middle income,27.94,46.77,3.97,3.904
+Azerbaijan,22100.0,Eastern Europe and Central Asia,Authoritarian,2.8,Oil & Gas,22100.0,Upper middle income,26.55,42.87,6.14,4.848
+Mexico,22000.0,Latin America and the Carib­bean,Hybrid regime,5.40,No Bias,22000.0,Upper middle income,44.01,64.61,1.87,2.124
+Gabon,18900.0,Sub-Saharan Africa,Authoritarian,3.49,No Bias,18900.0,Upper middle income,38.02,43.32,2.24,2.241
+Brazil,19600.0,Latin America and the Carib­bean,Flawed democracy,6.76,No Bias,19600.0,Upper middle income,51.40,56.78,1.02,1.196
+Turkmenistan,18000.0,Eastern Europe and Central Asia,Authoritarian,1.54,No Bias,18000.0,Upper middle income,40.81,47.99,2.72,2.404
+Bosnia and Herzegovina,20400.0,Eastern Europe and Central Asia,Hybrid regime,5.23,No Bias,20400.0,Upper middle income,33.03,34.25,2.94,2.936
+Paraguay,16300.0,Latin America and the Carib­bean,Flawed democracy,6.04,No Bias,16300.0,Upper middle income,45.11,52.41,1.83,1.831
+Suriname,19400.0,Latin America and the Carib­bean,Flawed democracy,7.03,No Bias,19400.0,Upper middle income,38.10,52.41,,2.207
+Colombia,18500.0,Latin America and the Carib­bean,Flawed democracy,6.04,No Bias,18500.0,Upper middle income,52.90,60.62,1.17,1.033
+Egypt,16800.0,Middle East and North Africa,Authoritarian,2.79,No Bias,16800.0,Lower middle income,31.89,47.60,3.84,3.841
+Mongolia,16800.0,Asia and Austral­asia,Flawed democracy,6.5,No Bias,16800.0,Upper middle income,32.74,42.51,3.27,3.387
+Ukraine,16300.0,Eastern Europe and Central Asia,Hybrid regime,4.79,No Bias,16300.0,Upper middle income,25.63,38.26,4.25,4.257
+Botswana,18100.0,Sub-Saharan Africa,Flawed democracy,7.63,No Bias,18100.0,Upper middle income,53.33,59.26,1.53,1.532
+Moldova,16500.0,Eastern Europe and Central Asia,Hybrid regime,5.86,No Bias,16500.0,Upper middle income,25.73,33.29,4.34,4.344
+Bhutan,14600.0,Asia and Austral­asia,Hybrid regime,5.65,No Bias,14600.0,Lower middle income,28.46,49.19,3.63,3.633
+Peru,15700.0,Latin America and the Carib­bean,Hybrid regime,5.88,No Bias,15700.0,Upper middle income,40.25,57.27,2.12,2.112
+Iran,16200.0,Middle East and North Africa,Authoritarian,1.96,No Bias,16200.0,Upper middle income,40.94,52.39,2.31,2.831
+Vietnam,14400.0,Asia and Austral­asia,Authoritarian,2.62,No Bias,14400.0,Lower middle income,36.81,45.82,2.53,2.569
+Algeria,15400.0,Middle East and North Africa,Authoritarian,3.55,Oil & Gas,15400.0,Upper middle income,27.62,38.08,4.05,4.046
+Indonesia,14500.0,Asia and Austral­asia,Flawed democracy,6.37,No Bias,14500.0,Upper middle income,37.92,41.24,2.80,3.328
+Equatorial Guinea,15500.0,Sub-Saharan Africa,Authoritarian,1.92,No Bias,15500.0,Upper middle income,50.20,51.39,,
+Sri Lanka,13800.0,Asia and Austral­asia,Flawed democracy,6.57,No Bias,13800.0,Lower middle income,37.66,42.23,3.11,3.113
+Libya,12300.0,Middle East and North Africa,Authoritarian,2.31,No Bias,12300.0,Upper middle income,30.20,44.13,,
+Ecuador,13900.0,Latin America and the Carib­bean,Hybrid regime,5.2,No Bias,13900.0,Upper middle income,45.47,44.83,1.66,1.640
+Fiji,14100.0,Asia and Austral­asia,Hybrid regime,5.39,No Bias,14100.0,Upper middle income,30.71,48.59,3.47,3.468
+South Africa,13600.0,Sub-Saharan Africa,Flawed democracy,7.16,No Bias,13600.0,Upper middle income,66.99,65.41,1.09,0.857
+Guatemala,12600.0,Latin America and the Carib­bean,Hybrid regime,4.65,No Bias,12600.0,Upper middle income,48.28,52.41,1.67,1.672
+Tunisia,12700.0,Middle East and North Africa,Hybrid regime,4.65,No Bias,12700.0,Lower middle income,32.82,41.37,3.16,3.083
+El Salvador,11700.0,Latin America and the Carib­bean,Hybrid regime,4.57,No Bias,11700.0,Upper middle income,38.76,42.70,1.92,1.926
+Uzbekistan,10500.0,Eastern Europe and Central Asia,Authoritarian,2.10,No Bias,10500.0,Lower middle income,35.27,48.30,2.88,2.495
+Jamaica,10300.0,Latin America and the Carib­bean,Flawed democracy,6.74,No Bias,10300.0,Upper middle income,37.48,52.41,2.61,2.176
+Philippines,10400.0,Asia and Austral­asia,Flawed democracy,6.31,No Bias,10400.0,Lower middle income,40.68,49.42,2.91,2.678
+Cape Verde,9900.0,Sub-Saharan Africa,Flawed democracy,7.58,No Bias,9900.0,Lower middle income,42.38,49.08,2.22,2.219
+Eswatini,10400.0,Sub-Saharan Africa,Authoritarian,2.6,No Bias,10400.0,Lower middle income,54.58,59.88,1.41,1.407
+Jordan,9500.0,Middle East and North Africa,Authoritarian,3.28,No Bias,9500.0,Lower middle income,33.58,48.36,3.16,3.455
+Iraq,12700.0,Middle East and North Africa,Authoritarian,3.13,Oil & Gas,12700.0,Upper middle income,47.20,50.67,1.28,3.680
+India,9800.0,Asia and Austral­asia,Flawed democracy,6.96,No Bias,9800.0,Lower middle income,37.06,57.13,2.90,2.898
+Bolivia,9800.0,Latin America and the Carib­bean,Hybrid regime,5.38,No Bias,9800.0,Lower middle income,40.91,52.41,1.77,1.775
+Namibia,10300.0,Sub-Saharan Africa,Flawed democracy,6.48,No Bias,10300.0,Upper middle income,59.07,64.20,0.96,0.965
+Morocco,9100.0,Middle East and North Africa,Hybrid regime,4.97,No Bias,9100.0,Lower middle income,39.55,49.43,2.70,2.700
+Laos,8600.0,Asia and Austral­asia,Authoritarian,1.71,No Bias,8600.0,Lower middle income,38.80,45.68,2.95,2.955
+Lebanon,11300.0,Middle East and North Africa,Authoritarian,3.81,No Bias,11300.0,Lower middle income,31.83,54.17,3.09,3.093
+Bangladesh,8500.0,Asia and Austral­asia,Hybrid regime,4.27,No Bias,8500.0,Lower middle income,32.39,36.52,3.63,3.467
+Angola,7300.0,Sub-Saharan Africa,Authoritarian,3.94,Oil & Gas,7300.0,Lower middle income,51.27,58.01,1.33,1.335
+Kyrgyzstan,7000.0,Eastern Europe and Central Asia,Authoritarian,3.27,No Bias,7000.0,Lower middle income,28.99,43.35,4.04,4.375
+Nicaragua,7700.0,Latin America and the Carib­bean,Authoritarian,1.97,No Bias,7700.0,Lower middle income,46.16,52.41,1.98,1.977
+Djibouti,6800.0,Sub-Saharan Africa,Authoritarian,2.7,No Bias,6800.0,Lower middle income,41.59,49.55,1.94,1.944
+Nigeria,5700.0,Sub-Saharan Africa,Hybrid regime,4.10,No Bias,5700.0,Lower middle income,35.13,42.72,2.88,2.885
+Venezuela,4900.0,Latin America and the Carib­bean,Authoritarian,2.13,No Bias,4900.0,,37.80,54.96,2.50,1.244
+Ghana,7100.0,Sub-Saharan Africa,Flawed democracy,6.24,No Bias,7100.0,Lower middle income,43.52,48.91,1.61,1.611
+Mauritania,6400.0,Sub-Saharan Africa,Authoritarian,3.84,No Bias,6400.0,Lower middle income,32.62,40.48,2.98,3.133
+Pakistan,5500.0,Asia and Austral­asia,Authoritarian,2.44,No Bias,5500.0,Lower middle income,29.59,43.94,4.22,4.222
+Cambodia,7000.0,Asia and Austral­asia,Authoritarian,2.7,No Bias,7000.0,Lower middle income,30.76,55.74,3.93,
+Ivory Coast,6700.0,Sub-Saharan Africa,Hybrid regime,4.24,No Bias,6700.0,Lower middle income,37.17,54.66,2.90,3.150
+Zimbabwe,3500.0,Sub-Saharan Africa,Authoritarian,2.98,No Bias,3500.0,Lower middle income,50.26,58.95,1.93,2.539
+Honduras,6600.0,Latin America and the Carib­bean,Hybrid regime,4.87,No Bias,6600.0,Lower middle income,48.10,52.41,1.24,1.243
+Kenya,5800.0,Sub-Saharan Africa,Hybrid regime,5.05,No Bias,5800.0,Lower middle income,38.70,48.72,2.91,2.923
+Guinea,4000.0,Sub-Saharan Africa,Authoritarian,2.15,No Bias,4000.0,Lower middle income,29.59,37.89,3.48,3.478
+Republic of the Congo,6200.0,Sub-Saharan Africa,Authoritarian,2.79,No Bias,6200.0,Lower middle income,48.94,55.93,1.56,1.562
+Tajikistan,4800.0,Eastern Europe and Central Asia,Authoritarian,1.94,No Bias,4800.0,Lower middle income,34.00,38.12,2.95,2.953
+Nepal,5000.0,Asia and Austral­asia,Hybrid regime,4.01,No Bias,5000.0,Lower middle income,32.84,33.81,3.50,3.672
+Cameroon,4900.0,Sub-Saharan Africa,Authoritarian,2.56,No Bias,4900.0,Lower middle income,46.64,52.05,1.72,2.127
+Palestine,3800.0,Middle East and North Africa,Authoritarian,3.44,No Bias,3800.0,Lower middle income,33.69,50.06,2.90,2.898
+Senegal,4500.0,Sub-Saharan Africa,Flawed democracy,6.05,No Bias,4500.0,Lower middle income,38.31,47.80,2.96,3.021
+Timor-Leste,4200.0,Asia and Austral­asia,Flawed democracy,6.97,No Bias,4200.0,Lower middle income,28.65,46.30,4.04,4.045
+Myanmar,5300.0,Asia and Austral­asia,Authoritarian,0.96,No Bias,5300.0,Lower middle income,30.70,51.12,3.76,3.764
+Benin,3900.0,Sub-Saharan Africa,Hybrid regime,4.26,No Bias,3900.0,Lower middle income,37.95,46.94,2.88,3.108
+Ethiopia,2900.0,Sub-Saharan Africa,Authoritarian,3.13,No Bias,2900.0,,34.99,45.47,2.89,2.889
+Papua New Guinea,4300.0,Asia and Austral­asia,Hybrid regime,5.90,No Bias,4300.0,Lower middle income,41.85,50.25,1.87,1.870
+Syria,4200.0,Middle East and North Africa,Authoritarian,1.37,No Bias,4200.0,Low income,34.20,54.25,3.80,3.798
+Rwanda,3300.0,Sub-Saharan Africa,Authoritarian,3.34,No Bias,3300.0,Low income,43.71,53.94,2.44,2.437
+Zambia,3700.0,Sub-Saharan Africa,Hybrid regime,5.82,No Bias,3700.0,Lower middle income,44.00,61.74,1.10,1.473
+Tanzania,3700.0,Sub-Saharan Africa,Hybrid regime,5.13,No Bias,3700.0,Lower middle income,40.49,51.37,2.88,2.875
+Togo,2800.0,Sub-Saharan Africa,Authoritarian,2.88,No Bias,2800.0,Low income,,50.03,2.29,2.785
+Comoros,3600.0,Sub-Saharan Africa,Authoritarian,2.81,No Bias,3600.0,Lower middle income,45.33,50.26,1.61,1.617
+Uganda,2900.0,Sub-Saharan Africa,Hybrid regime,4.31,No Bias,2900.0,Low income,42.71,52.82,2.43,2.428
+Sierra Leone,3100.0,Sub-Saharan Africa,Hybrid regime,4.44,No Bias,3100.0,Low income,35.69,47.00,3.35,3.352
+Gambia,3000.0,Sub-Saharan Africa,Hybrid regime,4.47,No Bias,3000.0,Low income,38.76,45.87,2.59,2.594
+Mali,2900.0,Sub-Saharan Africa,Authoritarian,2.40,No Bias,2900.0,Low income,35.28,44.61,2.93,3.230
+Guinea-Bissau,2700.0,Sub-Saharan Africa,Authoritarian,1.37,No Bias,2700.0,Low income,34.77,44.09,3.31,3.393
+Chad,2600.0,Sub-Saharan Africa,Authoritarian,1.76,No Bias,2600.0,Low income,37.50,46.73,2.92,2.808
+Lesotho,2600.0,Sub-Saharan Africa,Flawed democracy,6.23,No Bias,2600.0,Lower middle income,44.88,49.51,1.72,1.722
+Burkina Faso,2500.0,Sub-Saharan Africa,Authoritarian,2.55,No Bias,2500.0,Low income,43.02,54.84,2.62,3.029
+Haiti,2800.0,Latin America and the Carib­bean,Authoritarian,2.81,No Bias,2800.0,Lower middle income,41.10,52.41,2.10,0.765
+Sudan,1900.0,Middle East and North Africa,Authoritarian,1.46,No Bias,1900.0,Low income,34.24,45.04,3.17,3.175
+Afghanistan,2000.0,Asia and Austral­asia,Authoritarian,0.25,No Bias,2000.0,Low income,31.00,41.94,,
+Niger,1800.0,Sub-Saharan Africa,Authoritarian,1.95,No Bias,1800.0,Low income,37.26,49.19,3.20,3.777
+Central African Republic,1100.0,Sub-Saharan Africa,Authoritarian,1.18,No Bias,1100.0,Low income,43.05,64.91,2.13,2.143
+Democratic Republic of the Congo,1500.0,Sub-Saharan Africa,Authoritarian,1.92,No Bias,1500.0,Low income,,48.84,2.09,2.128
+Madagascar,1700.0,Sub-Saharan Africa,Hybrid regime,5.06,No Bias,1700.0,Low income,42.65,50.76,2.16,2.223
+Liberia,1700.0,Sub-Saharan Africa,Hybrid regime,5.57,No Bias,1700.0,Low income,35.27,43.24,2.94,2.941
+Malawi,1600.0,Sub-Saharan Africa,Flawed democracy,6.10,No Bias,1600.0,Low income,38.54,48.41,2.85,2.851
+Mozambique,1500.0,Sub-Saharan Africa,Authoritarian,3.38,No Bias,1500.0,Low income,50.45,64.63,1.59,1.714
+Yemen,200.0,Middle East and North Africa,Authoritarian,1.95,No Bias,200.0,Low income,36.71,55.11,3.00,3.005
+Burundi,800.0,Sub-Saharan Africa,Authoritarian,2.13,No Bias,800.0,Low income,38.62,48.39,2.76,2.876
