@@ -67,7 +67,7 @@ $`y = \alpha + e^{\beta x} \kern{1in} \text{(Equation 1)}`$
 Where:
 - $`x`$ is the democracy index
 - $`y`$ is the GDP per capita
-- $`\alpha \text{and} \beta`$ are constants to be determined
+- $`\alpha \text{ and } \beta`$ are constants to be determined
 
 The resulting model ([Figure 3](#figure-3)) has a coefficient of determination ($`R^2`$) of 0.652 and an adjusted ($`R^2`$) of 0.647. The root mean squared error (RMSE) is 12450.
 
