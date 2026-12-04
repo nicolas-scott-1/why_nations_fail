@@ -1,6 +1,6 @@
 # Evaluating the hypothesis in "Why nations fail"
 
-Author: Nicolas Scott
+Author: Nicolas Scott\
 Year: 2026
 
 ## Abstract
